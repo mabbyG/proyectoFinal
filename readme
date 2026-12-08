@@ -1,0 +1,14 @@
+pagina de e-commerce
+
+Estructuras:
+JS
+mi-ecommerce/
+├── index.html
+├── css/
+│   └── ...
+└── js/
+    ├── app.js          <-- Punto de entrada (el único que va en el HTML)
+    ├── ui.js           <-- Alertas flotantes y modal de finalizar compra
+    ├── carrito.js      <-- Toda la lógica de agregar, sumar, borrar y LocalStorage
+    ├── estrellas.js    <-- Puntuación de 5 estrellas en las cards
+    └── scroll.js       <-- Botón flotante "subir al inicio"

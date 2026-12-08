@@ -1,0 +1,41 @@
+
+*,
+*:after,
+*:before {
+  box-sizing: border-box;
+  text-decoration: none;
+  padding: 0;
+  margin: 0;
+}
+:root {
+  --primary-colour: #f26ddc;
+  --primary-colourHover: #f22ebe;
+  --button-colour: #f2b544;
+  --button-colourHover: #f2921d;
+  --alternative-colour: #f2e4e8;
+}
+
+html {
+  box-sizing: inherit;
+  font-size: 62.5%;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-size: 1.6rem;
+  color: #f7f8f9;
+  line-height: 1.4;
+}
+
+img {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+  border-top-left-radius: 0.7rem;
+  border-top-right-radius: 0.7rem;
+}
+
+:is(h1, h2, h3, h4) {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+}

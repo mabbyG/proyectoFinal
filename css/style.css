@@ -1,0 +1,18 @@
+/* css/style.css */
+
+/* 1. Bases  */
+@import "./variables-global.css";
+
+
+/* 2. Secciones y componentes */
+@import "./header.css";
+@import "./productos.css";
+@import "./carrito.css";
+@import "./contacto.css";
+@import "./footer.css";
+
+
+
+
+
+

@@ -1,289 +1,728 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="/assets/plugins/fontawesome/css/all.min.css">
-    <link rel="stylesheet" href="/assets/css/style.css">
-    <title>Document</title>
+    <link rel="icon" type="image/png" sizes="16x16" href="./assets/img/favicon.ico">
+    <link rel="https://cloudflare.com" />
+   
+
+    <link rel="stylesheet" href="./css/style.css">
+    <title>MB</title>
 </head>
+
+
 <body>
     <header class="header">
-        <div class="header-content container">
-            <nav class="navigation">
-                <a href="/">
-                    <p class="logotipo">Shopping<span>Cart</span></p>
-                </a>
-                
-                <div class="btn-cart">
-                    <button type="button"><i class="fa-solid fa-cart-shopping icon-cart"></i></button>  
-                    <span id="cartCount">0</span>
+        <div class="header-content">
 
-                    <div class="cart">
-                        <div class="cart-responsive">
-                            <table>
-                                <thead>
-                                    <tr>
-                                        <th>Image</th>
-                                        <th>Description</th>
-                                        <th>Price</th>
-                                        <th>Quantity</th>
-                                        <th>Action</th>
-                                    </tr>
-                                </thead>
-                                <tbody id="contentProducts">
-                                    <tbody id="contentProducts">
-</tbody>
+            <div class="container-logo">
 
-<tfoot>
-    <tr>
-        <td colspan="5" class="total">
-            <h4 class="heading-total">Total: <span id="total">$0.00</span></h4>
-        </td>
-    </tr>
-    <tr>
-        <td colspan="5">
-            <button type="button" id="emptyCart">Empty Cart</button>
-        </td>
-    </tr>
-</tfoot>
+                <nav class="navigation">
+                    <a href="./index.html">
+                        <img class="logo-img" src="./assets/img/logo.png" alt="logotipo">
+                        <p class="logotipo">Amigurumis<span>MB</span></p>
+                    </a>
+                    <a href="#listProducts">Creaciones</a>
+                    <a href="./contacto.html">Contacto</a>
+                </nav>
 
-                                   <!--
-                                </tbody>
-                    
-                                <tfoot>
-                                    <tr>
-                                        <td colspan="5" class="total">
-                                            <h4 class="heading-total">Total: <span id="total"></span></h4>
-                                        </td>
-                                    </tr>
-                                    <tr>
-                                        <td colspan="5">
-                                            <button type="button" id="emptyCart">Empty Cart</button>
-                                        </td>
-                                    </tr>
-                                </tfoot>-->
-                                </tbody>
-                            </table>
-                        </div>
+
+            </div>
+
+            <div class="btn-cart">
+                <button type="button" aria-label="Abrir carrito">
+                    <svg class="icon-cart" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ffffff"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M5 11h14l-1.5 9h-11z" />
+                        <path d="M9 11l3-6" />
+                        <path d="M15 11l-3-6" />
+                    </svg>
+                </button>
+                <span id="cartCount">0</span>
+
+
+                <div class="cart">
+                    <div class="cart-responsive">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Imagen</th>
+                                    <th>Descripcion</th>
+                                    <th>Precio</th>
+                                    <th>Cantidad</th>
+                                    <th>Eliminar</th>
+                                </tr>
+                            </thead>
+                            <tbody id="contentProducts"></tbody>
+
+                            <tfoot>
+                                <tr>
+                                    <td colspan="5" class="total">
+                                        <h4 class="heading-total">Total: <span id="total">$0.00</span></h4>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td colspan="5">
+                                        <button type="button" id="emptyCart">Finalizar compra</button>
+                                    </td>
+                                </tr>
+                            </tfoot>
+                        </table>
                     </div>
+                </div>
 
-                </div> 
+            </div>
 
-                
 
-            </nav>
+
+
         </div>
 
         <form class="form-header">
             <input type="search" name="search" placeholder="Search...">
-            <button type="submit"><i class="fa-solid fa-magnifying-glass icon-glass"></i></button>
+            <button type="submit">
+                <svg class="icon-glass" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+
+            </button>
         </form>
     </header>
-
     <section class="banner">
         <div class="banner-grid container">
             <div class="banner-item">
-                <i class="fa-regular fa-lightbulb icon-banner"></i>
-                <h3>Bright Ideas, Precise Choices, Timely Deals</h3>
+                <img class="icon-banner" src="./assets/img/save-world_8909186.png" alt="imagen mundo">
+                <h3>Comprometidos con el planeta, usamos materiales sustentables</h3>
             </div>
             <div class="banner-item">
-                <i class="fa-solid fa-bullseye icon-banner"></i>
-                <h3>Innovation, Focus, and Speed: Get It All Here!</h3>
+                <img class="icon-banner" src="./assets/img/organic-cotton_14850087.png" alt="imagen de algodon">
+                <h3>Algodón organico</h3>
             </div>
             <div class="banner-item">
-                <i class="fa-regular fa-clock icon-banner"></i>
-                <h3>Smart Tech, Targeted Solutions, Just in Time!</h3>
+                <img class="icon-banner" src="./assets/img/hand-made_5579336.png" alt="manos">
+                <h3>Artesania hecha con amor</h3>
             </div>
         </div>
     </section>
 
+
     <main>
         <section class="products" id="listProducts">
-            <h2>Products</h2>
+            <h2>Creaciones</h2>
             <div class="products-grid container">
-                <div class="product">
-                    <img src="/assets/img/products/product-01.jpg" alt="image product">
-                    <div class="product-info">
-                        <h4>Keyboard</h4>
-                        <p class="product-text">Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
-                        
-                        <i class="fa-solid fa-star icon-star"></i>
-                        <i class="fa-solid fa-star icon-star"></i>
-                        <i class="fa-solid fa-star icon-star"></i>
-                        <i class="fa-solid fa-star icon-star"></i>
-                        <i class="fa-solid fa-star icon-star"></i>
 
+
+                <div class="product">
+                    <div class="card-img-box">
+                        <img src="/assets/img/products/flia conejin.webp" alt="image product">
+                    </div>
+                    <div class="product-info">
+                        <h4>familia conejin</h4>
+                        <p class="product-text">Dulce set de conejitos tejidos al crochet en hilo de algodón, suaves y llenos de ternura para acompañar los juegos o decorar.</p>
+                        <!-- Sistema de 5 estrellas -->
+                        <div class="rating-stars" data-rating="0">
+                            <button type="button" class="star" data-valor="1" aria-label="1 estrella">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                    </polygon>
+                                </svg>
+                            </button>
+                            <button type="button" class="star" data-valor="2" aria-label="2 estrellas">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                    </polygon>
+                                </svg>
+                            </button>
+                            <button type="button" class="star" data-valor="3" aria-label="3 estrellas">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                    </polygon>
+                                </svg>
+                            </button>
+                            <button type="button" class="star" data-valor="4" aria-label="4 estrellas">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                    </polygon>
+                                </svg>
+                            </button>
+                            <button type="button" class="star" data-valor="5" aria-label="5 estrellas">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                    </polygon>
+                                </svg>
+                            </button>
+                        </div>
                         <div class="price">
                             <span>$35.00</span>
-                            <p id="currentPrice">$18.00</p>
+                            <p id="currentPrice">$398.00</p>
                         </div>
                         <button class="btn-add" type="button" data-id="1">Add Cart</button>
                     </div>
                 </div><!--.product-->
+
                 <div class="product">
-                    <img src="/assets/img/products/product-02.jpg" alt="image product">
+                    <div class="card-img-box">
+                        <img src="/assets/img/products/flia jirafin.webp" alt="image product">
+                    </div>
                     <div class="product-info">
-                        <h4>Earphones</h4>
-                        <p class="product-text">Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
-                
-                        <i class="fa-solid fa-star icon-star"></i>
-                        <i class="fa-solid fa-star icon-star"></i>
-                        <i class="fa-solid fa-star icon-star"></i>
-                        <i class="fa-solid fa-star icon-star"></i>
-                        <i class="fa-solid fa-star icon-star"></i>
-                
+                        <h4>Familia Jirafin</h4>
+                        <p class="product-text">Adorables jirafas tejidas punto por punto con detalles delicados, pensadas para regalar calidez en cada rincón.</p>
+                        <!-- Sistema de 5 estrellas -->
+  <div class="rating-stars" data-rating="0">
+    <button type="button" class="star" data-valor="1" aria-label="1 estrella">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+    <button type="button" class="star" data-valor="2" aria-label="2 estrellas">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+    <button type="button" class="star" data-valor="3" aria-label="3 estrellas">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+    <button type="button" class="star" data-valor="4" aria-label="4 estrellas">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+    <button type="button" class="star" data-valor="5" aria-label="5 estrellas">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+  </div>
                         <div class="price">
                             <span>$35.00</span>
-                            <p id="currentPrice">$18.00</p>
+                            <p id="currentPrice">$408.00</p>
                         </div>
                         <button class="btn-add" type="button" data-id="2">Add Cart</button>
                     </div>
                 </div><!--.product-->
                 <div class="product">
-                    <img src="/assets/img/products/product-03.jpg" alt="image product">
+                    <div class="card-img-box">
+                        <img src="/assets/img/products/gato naranjoso.webp" alt="image product">
+                    </div>
                     <div class="product-info">
-                        <h4>Mouse</h4>
-                        <p class="product-text">Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
-                
-                        <i class="fa-solid fa-star icon-star"></i>
-                        <i class="fa-solid fa-star icon-star"></i>
-                        <i class="fa-solid fa-star icon-star"></i>
-                        <i class="fa-solid fa-star icon-star"></i>
-                        <i class="fa-solid fa-star icon-star"></i>
-                
+                        <h4>Naranjoso</h4>
+                        <p class="product-text">Tierno gatito atigrado tejido artesanalmente con hilo de algodón, el detalle ideal para quienes aman los michis.</p>
+                        <!-- Sistema de 5 estrellas -->
+  <div class="rating-stars" data-rating="0">
+    <button type="button" class="star" data-valor="1" aria-label="1 estrella">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+    <button type="button" class="star" data-valor="2" aria-label="2 estrellas">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+    <button type="button" class="star" data-valor="3" aria-label="3 estrellas">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+    <button type="button" class="star" data-valor="4" aria-label="4 estrellas">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+    <button type="button" class="star" data-valor="5" aria-label="5 estrellas">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+  </div>
                         <div class="price">
                             <span>$35.00</span>
-                            <p id="currentPrice">$18.00</p>
+                            <p id="currentPrice">$258.00</p>
                         </div>
                         <button class="btn-add" type="button" data-id="3">Add Cart</button>
                     </div>
                 </div><!--.product-->
+
                 <div class="product">
-                    <img src="/assets/img/products/product-04.jpg" alt="image product">
+                    <div class="card-img-box">
+                        <img src="/assets/img/products/hinchas de futbol.webp" alt="image product">
+                    </div>
                     <div class="product-info">
-                        <h4>Clock</h4>
-                        <p class="product-text">Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
-                
-                        <i class="fa-solid fa-star icon-star"></i>
-                        <i class="fa-solid fa-star icon-star"></i>
-                        <i class="fa-solid fa-star icon-star"></i>
-                        <i class="fa-solid fa-star icon-star"></i>
-                        <i class="fa-solid fa-star icon-star"></i>
-                
+                        <h4>hinchas de Futbol</h4>
+                        <p class="product-text">Amigurumis personalizados con los colores de tu equipo favorito, tejidos a mano para alentar en cada partido.</p>
+                        
+                        <!-- Sistema de 5 estrellas -->
+  <div class="rating-stars" data-rating="0">
+    <button type="button" class="star" data-valor="1" aria-label="1 estrella">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+    <button type="button" class="star" data-valor="2" aria-label="2 estrellas">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+    <button type="button" class="star" data-valor="3" aria-label="3 estrellas">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+    <button type="button" class="star" data-valor="4" aria-label="4 estrellas">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+    <button type="button" class="star" data-valor="5" aria-label="5 estrellas">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+  </div>
                         <div class="price">
                             <span>$35.00</span>
-                            <p id="currentPrice">$18.00</p>
+                            <p id="currentPrice">$6548.00</p>
                         </div>
                         <button class="btn-add" type="button" data-id="4">Add Cart</button>
                     </div>
                 </div><!--.product-->
                 <div class="product">
-                    <img src="/assets/img/products/product-05.jpg" alt="image product">
+                    <div class="card-img-box">
+                        <img src="/assets/img/products/llama.webp" alt="image product">
+                    </div>
                     <div class="product-info">
-                        <h4>Wifi</h4>
-                        <p class="product-text">Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
-                
-                        <i class="fa-solid fa-star icon-star"></i>
-                        <i class="fa-solid fa-star icon-star"></i>
-                        <i class="fa-solid fa-star icon-star"></i>
-                        <i class="fa-solid fa-star icon-star"></i>
-                        <i class="fa-solid fa-star icon-star"></i>
-                
+                        <h4>Llama Jujeña</h4>
+                        <p class="product-text">Inspirada en el norte argentino, tejida artesanalmente con manta y pompones coloridos llenos de tradición.</p>
+                       <!-- Sistema de 5 estrellas -->
+  <div class="rating-stars" data-rating="0">
+    <button type="button" class="star" data-valor="1" aria-label="1 estrella">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+    <button type="button" class="star" data-valor="2" aria-label="2 estrellas">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+    <button type="button" class="star" data-valor="3" aria-label="3 estrellas">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+    <button type="button" class="star" data-valor="4" aria-label="4 estrellas">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+    <button type="button" class="star" data-valor="5" aria-label="5 estrellas">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+  </div>
                         <div class="price">
                             <span>$35.00</span>
-                            <p id="currentPrice">$18.00</p>
+                            <p id="currentPrice">$818.00</p>
                         </div>
                         <button class="btn-add" type="button" data-id="5">Add Cart</button>
                     </div>
                 </div><!--.product-->
                 <div class="product">
-                    <img src="/assets/img/products/product-06.jpg" alt="image product">
+                    <div class="card-img-box">
+                        <img src="/assets/img/products/pinguino blue.webp" alt="image product">
+                    </div>
                     <div class="product-info">
-                        <h4>Desktop Computer</h4>
-                        <p class="product-text">Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
-                
-                        <i class="fa-solid fa-star icon-star"></i>
-                        <i class="fa-solid fa-star icon-star"></i>
-                        <i class="fa-solid fa-star icon-star"></i>
-                        <i class="fa-solid fa-star icon-star"></i>
-                        <i class="fa-solid fa-star icon-star"></i>
-                
+                        <h4>Pinguino Blue</h4>
+                        <p class="product-text">Simpático pingüino tejido a mano en tonos azules, suave al tacto e ideal para abrazar o sumar a tu colección.</p>
+                       <!-- Sistema de 5 estrellas -->
+  <div class="rating-stars" data-rating="0">
+    <button type="button" class="star" data-valor="1" aria-label="1 estrella">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+    <button type="button" class="star" data-valor="2" aria-label="2 estrellas">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+    <button type="button" class="star" data-valor="3" aria-label="3 estrellas">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+    <button type="button" class="star" data-valor="4" aria-label="4 estrellas">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+    <button type="button" class="star" data-valor="5" aria-label="5 estrellas">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+  </div>
                         <div class="price">
                             <span>$35.00</span>
-                            <p id="currentPrice">$18.00</p>
+                            <p id="currentPrice">$550.00</p>
                         </div>
                         <button class="btn-add" type="button" data-id="6">Add Cart</button>
                     </div>
                 </div><!--.product-->
                 <div class="product">
-                    <img src="/assets/img/products/product-07.jpg" alt="image product">
+                    <div class="card-img-box">
+                        <img src="/assets/img/products/stich.webp" alt="image product">
+                    </div>
                     <div class="product-info">
-                        <h4>Laptop</h4>
-                        <p class="product-text">Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
-                
-                        <i class="fa-solid fa-star icon-star"></i>
-                        <i class="fa-solid fa-star icon-star"></i>
-                        <i class="fa-solid fa-star icon-star"></i>
-                        <i class="fa-solid fa-star icon-star"></i>
-                        <i class="fa-solid fa-star icon-star"></i>
-                
+                        <h4>stich</h4>
+                        <p class="product-text">El travieso personaje tejido al crochet con sus orejas características y terminaciones cuidadas, un regalo perfecto para fans.</p>
+                        <!-- Sistema de 5 estrellas -->
+  <div class="rating-stars" data-rating="0">
+    <button type="button" class="star" data-valor="1" aria-label="1 estrella">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+    <button type="button" class="star" data-valor="2" aria-label="2 estrellas">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+    <button type="button" class="star" data-valor="3" aria-label="3 estrellas">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+    <button type="button" class="star" data-valor="4" aria-label="4 estrellas">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+    <button type="button" class="star" data-valor="5" aria-label="5 estrellas">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+  </div>
                         <div class="price">
                             <span>$35.00</span>
-                            <p id="currentPrice">$18.00</p>
+                            <p id="currentPrice">$550.00</p>
                         </div>
                         <button class="btn-add" type="button" data-id="7">Add Cart</button>
                     </div>
                 </div><!--.product-->
                 <div class="product">
-                    <img src="/assets/img/products/product-08.jpg" alt="image product">
+                    <div class="card-img-box">
+                        <img src="/assets/img/products/brujita arcoiris.webp" alt="image product">
+                    </div>
                     <div class="product-info">
-                        <h4>Flash Memory</h4>
-                        <p class="product-text">Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
-                
-                        <i class="fa-solid fa-star icon-star"></i>
-                        <i class="fa-solid fa-star icon-star"></i>
-                        <i class="fa-solid fa-star icon-star"></i>
-                        <i class="fa-solid fa-star icon-star"></i>
-                        <i class="fa-solid fa-star icon-star"></i>
-                
+                        <h4>brujita arcoiris</h4>
+                        <p class="product-text">Tejida a mano en hilo de algodón con detalles llenos de color, ideal para decorar o regalar magia artesanal.</p>
+                       <!-- Sistema de 5 estrellas -->
+  <div class="rating-stars" data-rating="0">
+    <button type="button" class="star" data-valor="1" aria-label="1 estrella">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+    <button type="button" class="star" data-valor="2" aria-label="2 estrellas">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+    <button type="button" class="star" data-valor="3" aria-label="3 estrellas">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+    <button type="button" class="star" data-valor="4" aria-label="4 estrellas">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+    <button type="button" class="star" data-valor="5" aria-label="5 estrellas">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+  </div>
                         <div class="price">
                             <span>$35.00</span>
-                            <p id="currentPrice">$18.00</p>
+                            <p id="currentPrice">$550.00</p>
                         </div>
                         <button class="btn-add" type="button" data-id="8">Add Cart</button>
                     </div>
                 </div><!--.product-->
+
+
+            </div><!---seccion famosos-->
+        </section>
+        <section class="products" id="listProducts">
+            <h2>Personajes Famosos</h2>
+            <div class="products-grid container">
                 <div class="product">
-                    <img src="/assets/img/products/product-09.jpg" alt="image product">
+                    <div class="card-img-box">
+                        <img src="/assets/img/products/baby yoda.webp" alt="image product">
+                    </div>
                     <div class="product-info">
-                        <h4>Power Banck</h4>
-                        <p class="product-text">Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
-                
-                        <i class="fa-solid fa-star icon-star"></i>
-                        <i class="fa-solid fa-star icon-star"></i>
-                        <i class="fa-solid fa-star icon-star"></i>
-                        <i class="fa-solid fa-star icon-star"></i>
-                        <i class="fa-solid fa-star icon-star"></i>
-                
+                        <h4>Bebe Yoda</h4>
+                        <p class="product-text">Tierna versión tejida al crochet con acabado suave y detalles únicos, perfecta para fanáticos de la saga.</p>
+                        <!-- Sistema de 5 estrellas -->
+  <div class="rating-stars" data-rating="0">
+    <button type="button" class="star" data-valor="1" aria-label="1 estrella">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+    <button type="button" class="star" data-valor="2" aria-label="2 estrellas">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+    <button type="button" class="star" data-valor="3" aria-label="3 estrellas">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+    <button type="button" class="star" data-valor="4" aria-label="4 estrellas">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+    <button type="button" class="star" data-valor="5" aria-label="5 estrellas">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+  </div>
                         <div class="price">
                             <span>$35.00</span>
-                            <p id="currentPrice">$18.00</p>
+                            <p id="currentPrice">$190.00</p>
                         </div>
                         <button class="btn-add" type="button" data-id="9">Add Cart</button>
                     </div>
                 </div><!--.product-->
-            </div>
-        </section>
-    </main>
+                <div class="product">
+                    <div class="card-img-box">
+                        <img src="/assets/img/products/enfermera.webp" alt="image product">
+                    </div>
+                    <div class="product-info">
+                        <h4>Dra. Grace Anatomy</h4>
+                        <p class="product-text">Amigurumi personalizado con ambo médico tejido punto por punto, un regalo original para profesionales de la salud.</p>
+                        <!-- Sistema de 5 estrellas -->
+  <div class="rating-stars" data-rating="0">
+    <button type="button" class="star" data-valor="1" aria-label="1 estrella">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+    <button type="button" class="star" data-valor="2" aria-label="2 estrellas">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+    <button type="button" class="star" data-valor="3" aria-label="3 estrellas">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+    <button type="button" class="star" data-valor="4" aria-label="4 estrellas">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+    <button type="button" class="star" data-valor="5" aria-label="5 estrellas">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+  </div>
+                        <div class="price">
+                            <span>$35.00</span>
+                            <p id="currentPrice">$180.00</p>
+                        </div>
+                        <button class="btn-add" type="button" data-id="10">Add Cart</button>
+                    </div>
+                </div><!--.product-->
+                <div class="product">
+                    <div class="card-img-box">
+                        <img src="/assets/img/products/harry potter.webp" alt="image product">
+                    </div>
+                    <div class="product-info">
+                        <h4>Harry Potter</h4>
+                        <p class="product-text">El mago más famoso tejido artesanalmente con su bufanda y anteojos característicos, listo para acompañar tu colección.</p>
+                        <!-- Sistema de 5 estrellas -->
+  <div class="rating-stars" data-rating="0">
+    <button type="button" class="star" data-valor="1" aria-label="1 estrella">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+    <button type="button" class="star" data-valor="2" aria-label="2 estrellas">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+    <button type="button" class="star" data-valor="3" aria-label="3 estrellas">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+    <button type="button" class="star" data-valor="4" aria-label="4 estrellas">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+    <button type="button" class="star" data-valor="5" aria-label="5 estrellas">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+  </div>
+                        <div class="price">
+                            <span>$35.00</span>
+                            <p id="currentPrice">$5550.00</p>
+                        </div>
+                        <button class="btn-add" type="button" data-id="11">Add Cart</button>
+                    </div>
+                </div><!--.product-->
+                <div class="product">
+                    <div class="card-img-box">
+                        <img src="/assets/img/products/hermione -harry potter.webp" alt="image product">
+                    </div>
+                    <div class="product-info">
+                        <h4>Hermione -Harry Potter</h4>
+                        <p class="product-text">Tejida punto por punto con su uniforme escolar y detalles mágicos, compañera inseparable para los amantes de la saga.</p>
+                        <!-- Sistema de 5 estrellas -->
+  <div class="rating-stars" data-rating="0">
+    <button type="button" class="star" data-valor="1" aria-label="1 estrella">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+    <button type="button" class="star" data-valor="2" aria-label="2 estrellas">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+    <button type="button" class="star" data-valor="3" aria-label="3 estrellas">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+    <button type="button" class="star" data-valor="4" aria-label="4 estrellas">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+    <button type="button" class="star" data-valor="5" aria-label="5 estrellas">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+    </button>
+  </div>
+                        <div class="price">
+                            <span>$35.00</span>
+                            <p id="currentPrice">$600.00</p>
+                        </div>
+                        <button class="btn-add" type="button" data-id="12">Add Cart</button>
+                    </div>
+                </div><!--.product-->
 
-    <footer class="footer">
-        <div class="container">
-            <p>&copy;2024 ShoppingCart. All rights reserved</p>
+        
+    </main>
+    <footer class="container_footer">
+        <!-- Contenido del footer -->
+        <div class="redes_sociales">
+            <span>Nuestras Redes Sociales</span>
+
+            <div class="navigation">
+                <!-- Facebook -->
+                <a href="https://facebook.com" target="_blank" class="social_link" aria-label="Facebook">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                    </svg>
+                </a>
+
+                <!-- Instagram -->
+                <a href="https://instagram.com" target="_blank" class="social_link" aria-label="Instagram">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                    </svg>
+                </a>
+
+                <!-- Bloque de ubicación separado -->
+                <div class="ubicacion_info">
+                    <span class="ubicacion_titulo">Ubicación</span>
+                    <a href="#direccion" class="direccion_link">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                        B1825BRF, Anatole France 2116, Provincia de Buenos Aires
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mapa -->
+        <div class="mapa" id="direccion">
+            <iframe class="direccion"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3279.8280000856357!2d-58.39287802514034!3d-34.70951796309184!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bccd23354b9703%3A0xda73e97489ad606d!2sBRF%2C%20Anatole%20France%202116%2C%20B1825%20Lan%C3%BAs%2C%20Provincia%20de%20Buenos%20Aires!5e0!3m2!1ses!2sar!4v1792031459603!5m2!1ses!2sar"
+                allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin">
+            </iframe>
         </div>
     </footer>
 
-    <script src="/assets/plugins/fontawesome/js/all.min.js"></script>
-    <script src="/assets/js/app.js"></script>
+    <!-- Botón flotante para subir (fuera del footer) -->
+    <a href="#" class="btn_subir" aria-label="Volver al inicio">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="12" y1="19" x2="12" y2="5"></line>
+            <polyline points="5 12 12 5 19 12"></polyline>
+        </svg>
+    </a>
+    <!-- Modal de Confirmación de Compra -->
+<div id="modalCompra" class="modal-overlay">
+  <div class="modal-caja">
+    <div class="modal-icono">
+      <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#28a745" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="20 6 9 17 4 12"></polyline>
+      </svg>
+    </div>
+
+    <h3>¡Pedido finalizado!</h3>
+    <p>Para completar tu compra, transfiere el total de <strong id="modalTotal">$0.00</strong> al siguiente alias:</p>
+
+    <div class="alias-box">
+      <span id="aliasTexto">MbAmigu.mp</span>
+      <button type="button" id="btnCopiarAlias">Copiar alias</button>
+    </div>
+
+    <button type="button" id="btnCerrarModal" class="btn-cerrar-modal">Listo, cerrar</button>
+  </div>
+</div>
+
+
+    <script type="module" src="./js/app.js"></script>
+
 </body>
+
 </html>

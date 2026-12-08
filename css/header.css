@@ -1,0 +1,248 @@
+
+.header {
+  background:
+    linear-gradient(to right, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0.6) 100%),
+    url(../assets/img/hero-02.webp);
+  background-position: bottom center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-right: 10px;
+  margin-left: 10px;  
+  padding: 3rem 0;
+}
+.container-logo{
+  flex: 1;
+}
+.navigation  {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  width: 100%;
+  margin-right: 25px;
+ 
+  
+}
+/*imagen y logo juntos*/
+.navigation a:first-child{
+  display: flex;
+  align-items: center;
+  gap:10px;
+  margin-right: auto;
+
+}
+ .navigation a{
+  text-decoration: none;
+  color: var(--primary-colour);
+  font-weight: 600;
+  transition: color 0.3s ease;
+ }
+ 
+ .navigation a:hover{
+  color:var(--primary-colourHover)
+ }
+.logo-img {
+  width: 5rem;
+  height: 5rem;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.logotipo {
+  font-size: 4rem;
+  color: white;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  margin: 0;
+
+  span {
+    font-weight: 200;
+    color: var(--primary-colour);
+    font-size: 4rem;
+  }
+}
+/* =========================================
+   ADAPTACIÓN PARA CELULARES Y TABLETS CHICAS
+   ========================================= */
+@media (max-width: 768px) {
+  .header-content {
+    padding: 1.5rem 0.5rem;
+    align-items: flex-start; /* Mantiene el carrito alineado arriba con el logo */
+  }
+
+  /* Permite que los enlaces bajen debajo del logo sin empujar el carrito */
+  .navigation {
+    flex-wrap: wrap;
+    gap: 12px 20px;
+    margin-right: 10px;
+  }
+
+  /* El logo ocupa todo el ancho de la primera línea */
+  .navigation a:first-child {
+    width: 100%;
+    margin-right: 0;
+  }
+
+  /* Reduce ligeramente el tamaño del logo y texto para que entre cómodo */
+  .logo-img {
+    width: 3.8rem;
+    height: 3.8rem;
+  }
+
+  .logotipo,
+  .logotipo span {
+    font-size: 2.4rem;
+  }
+
+  /* Ajusta la altura del buscador del hero para que no quede tan alto en móvil */
+  .form-header {
+    padding: 8rem 0 12rem 0;
+  }
+}
+
+/* Ajuste extra para pantallas muy angostas (ej. 360px) */
+@media (max-width: 400px) {
+  .logotipo,
+  .logotipo span {
+    font-size: 2rem;
+  }
+
+  .navigation {
+    gap: 10px 15px;
+    font-size: 1.4rem;
+  }
+}
+
+/* 1. Contenedor padre como punto de referencia */
+.btn-cart {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+/* 2. Estilo limpio para el botón del ícono */
+.btn-cart > button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* 3. El número "0" posicionado encima de la cesta */
+#cartCount {
+  position: absolute;
+  top: -4px;             /* Lo sube hacia el borde superior */
+  right: -6px;           /* Lo mueve hacia la esquina derecha */
+  background-color: var(--primary-colour);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: bold;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 4px;        /* Evita que se deforme si llega a 10 o más productos */
+  border-radius: 50%;    /* Lo hace redondo */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;  /* Permite hacer clic a través del número sin bloquear el botón */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.icon-cart {
+      font-size: 5rem;
+      color: #fff;
+    }
+
+.form-header {
+  width: min(95%, 60rem);
+  margin: 0 auto;
+  padding: 20rem 0 30rem 0;
+  display: flex;
+  align-items: center;
+  input {
+    width: 100%;
+    padding: 1rem;
+    background-color: rgb(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-top-left-radius: 0.5rem;
+    border-bottom-left-radius: 0.5rem;
+    border-top: 1px solid white;
+    border-left: 1px solid white;
+    border-bottom: 1px solid white;
+    color: white;
+    font-size: 1.6rem;
+
+    &:focus,
+    &:active {
+      outline: none;
+    }
+  }
+  button {
+    background-color: var(--button-colour);
+    padding: 0.8rem;
+    border: none;
+    border-top: 1px solid white;
+    border-right: 1px solid white;
+    border-bottom: 1px solid white;
+    border-top-right-radius: 0.5rem;
+    border-bottom-right-radius: 0.5rem;
+  }
+
+  .icon-glass {
+    
+    font-size: 2.2rem;
+    color: #636363;
+  }
+}
+
+.banner {
+  background: linear-gradient(to right, #e029af 0%, #8b6285 100%);
+  padding: 4rem 0;
+}
+
+.banner-grid {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 8rem;
+  @media (min-width: 576px) {
+      grid-template-columns: repeat(1, 1fr);
+    }
+
+  @media (min-width: 768px) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+  @media (min-width: 1280px) {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+
+
+  .banner-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content:space-between;
+    gap: 3rem;
+
+    .icon-banner {
+      width: 5rem;
+      padding: auto;
+    }
+    h3 {
+      text-align: center;
+    }
+    .icon-banner,
+    h3 {
+      color: #404040;
+      font-weight: 400;
+    }
+  }

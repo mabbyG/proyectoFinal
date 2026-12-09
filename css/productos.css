@@ -92,31 +92,44 @@
     color: #2e2d2d;
   }
 
- .rating-stars {
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
-  margin: 8px 0;
+
+
+/* favoritos corazon- asegura que la caja de la imagen sea referencia para el corazón */
+.card-img-box {
+  position: relative;
 }
 
-.rating-stars .star {
-  background: none;
+/* Botón circular del corazón en la esquina superior derecha */
+.btn-fav {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.9);
   border: none;
-  padding: 0;
-  cursor: pointer;
-  color: #cccccc; /* Color gris apagado */
-  transition: color 0.2s ease, transform 0.15s ease;
+  color: #888888; /* Color contorno apagado */
   display: flex;
   align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s ease, color 0.2s ease;
 }
 
-.rating-stars .star:hover {
-  transform: scale(1.2); /* Efecto sutil de zoom al pasar el mouse */
+.btn-fav:hover {
+  transform: scale(1.12);
+  color: var(--primary-colour, #e029af);
 }
 
-/* Estrella pintada */
-.rating-stars .star.activa {
-  color: #f5b301; /* Amarillo dorado */
+/* Estado activo: corazón relleno con  color rosa/fucsia */
+.btn-fav.activo {
+  color: var(--primary-colour, #e029af);
+}
+
+.btn-fav.activo svg {
+  fill: var(--primary-colour);
 }
 
 
